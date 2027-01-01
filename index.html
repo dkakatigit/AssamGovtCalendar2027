@@ -38,7 +38,7 @@ h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(36px,5.7vw,76px);
 .legend{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 25px;padding:13px 5px 3px;font-size:13px;font-weight:800}
 .key{display:flex;align-items:center;gap:7px}.swatch{width:13px;height:13px;border-radius:50%}
 .red{background:var(--red)}.ltblue{background:var(--lightblue)}.purple{background:var(--purple)}.navy{background:var(--blue)}
-.instruction{text-align:center;color:#5f625d;font-size:12px;margin:6px 0 0}
+.instruction{text-align:center;color:var(--red);font-size:clamp(15px,1.7vw,20px);font-weight:900;line-height:1.35;margin:12px 0 16px;padding:11px 14px;background:#fff5df;border:2px solid #d0aa61;border-radius:8px;letter-spacing:.1px}
 .backdrop{display:none;position:fixed;inset:0;background:rgba(10,20,25,.58);z-index:20;align-items:center;justify-content:center;padding:18px}
 .backdrop.open{display:flex}
 .dialog{width:min(100%,460px);background:var(--card);border:3px solid var(--red);border-radius:13px;overflow:hidden;box-shadow:0 15px 55px #0006}
@@ -59,7 +59,7 @@ h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(36px,5.7vw,76px);
 <div class="emblem"><div><span>অসম</span>ASSAM</div></div>
 <div><h1>ASSAM 2027</h1><div class="sub">১৪৩৩–১৪৩৪ ভাস্কৰাব্দ <b>অসম</b></div></div>
 </header>
-<p class="instruction">Tap any coloured holiday date to view its details.</p>
+<p class="instruction">TAP ANY COLOURED HOLIDAY DATE TO VIEW ITS DETAILS</p>
 <section class="months" id="months" aria-label="2027 calendar"></section>
 <footer class="legend">
 <span class="key"><i class="swatch red"></i>General / weekly holiday</span>
